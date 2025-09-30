@@ -3,3 +3,6 @@ opencv-python
 numpy
 reportlab
 Pillow
+matplotlib
+pandas
+reportlab
